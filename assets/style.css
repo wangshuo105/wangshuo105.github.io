@@ -197,9 +197,10 @@ h1 {
 }
 
 .tags {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
+  max-width: 460px;
   list-style: none;
   margin: 0 0 28px;
   padding: 0;
@@ -212,6 +213,7 @@ h1 {
   background: rgba(255, 255, 255, 0.7);
   font-size: 0.82rem;
   color: var(--muted);
+  text-align: center;
 }
 
 .hero-links {
@@ -919,6 +921,16 @@ h1 {
   .avatar {
     width: 140px;
     height: 140px;
+  }
+
+  .tags {
+    max-width: none;
+    gap: 6px;
+  }
+
+  .tags li {
+    padding: 4px 6px;
+    font-size: 0.68rem;
   }
 
   .section {
