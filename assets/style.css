@@ -369,8 +369,9 @@ h1 {
 
 .facts {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
+  max-width: 640px;
   list-style: none;
   margin: 36px 0 0;
   padding: 0;
@@ -534,6 +535,27 @@ h1 {
   font-weight: 600;
   font-size: 0.98rem;
   line-height: 1.45;
+}
+
+.pub-title a,
+.patent-title a {
+  color: inherit;
+  border-bottom: 1px solid #d9d4c8;
+}
+
+.pub-title a:hover,
+.patent-title a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+  text-decoration: none;
+}
+
+.pub-title a::after,
+.patent-title a::after {
+  content: " ↗";
+  font-size: 0.75em;
+  color: var(--muted);
+  font-weight: 400;
 }
 
 .pub-authors {
