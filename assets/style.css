@@ -145,9 +145,9 @@ a:focus-visible {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.65fr) minmax(280px, 0.9fr);
-  gap: 56px;
-  align-items: start;
+  grid-template-columns: minmax(0, 1.25fr) 340px;
+  gap: 72px;
+  align-items: center;
 }
 
 .eyebrow {
@@ -280,7 +280,7 @@ h1 {
 }
 
 .card-name-zh {
-  margin: 2px 0 6px;
+  margin: 2px 0 16px;
   font-size: 0.92rem;
   letter-spacing: 0.16em;
   color: var(--muted);
@@ -878,6 +878,7 @@ h1 {
 
   .hero-card {
     max-width: 520px;
+    justify-self: center;
   }
 
   .cards {
