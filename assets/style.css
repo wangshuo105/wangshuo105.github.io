@@ -145,8 +145,8 @@ a:focus-visible {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) 340px;
-  gap: 72px;
+  grid-template-columns: minmax(0, 1.25fr) 380px;
+  gap: 60px;
   align-items: center;
 }
 
@@ -299,8 +299,8 @@ h1 {
 
 .card-facts div {
   display: grid;
-  grid-template-columns: 84px 1fr;
-  gap: 12px;
+  grid-template-columns: 74px 1fr;
+  gap: 10px;
   padding: 10px 0;
   border-bottom: 1px solid var(--line);
 }
